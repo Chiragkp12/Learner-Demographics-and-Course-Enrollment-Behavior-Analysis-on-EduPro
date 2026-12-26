@@ -1,0 +1,1229 @@
+{
+  "original_validation": {
+    "sheets": {
+      "Users": {
+        "row_count": 3000,
+        "column_count": 5,
+        "missing_values": {
+          "total_null_cells": 0,
+          "total_sentinel_strings": 0,
+          "by_column": {
+            "UserID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "UserName": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Age": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Gender": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Email": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            }
+          }
+        },
+        "duplicates": {
+          "duplicate_full_rows": 0,
+          "duplicate_primary_keys": 0,
+          "duplicate_rows_ignoring_pk": 0
+        },
+        "data_types": {
+          "is_valid": true,
+          "issues": [],
+          "columns": {
+            "UserID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "UserName": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "Age": {
+              "actual_dtype": "int64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "Gender": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "Email": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            }
+          }
+        },
+        "numerical_values": {
+          "total_invalid_values": 0,
+          "columns": {
+            "Age": {
+              "min_allowed": 13,
+              "max_allowed": 100,
+              "actual_min": 15.0,
+              "actual_max": 35.0,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            }
+          },
+          "cross_field_checks": {}
+        },
+        "id_format_invalid_counts": {
+          "UserID": 0
+        }
+      },
+      "Teachers": {
+        "row_count": 60,
+        "column_count": 7,
+        "missing_values": {
+          "total_null_cells": 0,
+          "total_sentinel_strings": 0,
+          "by_column": {
+            "TeacherID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "TeacherName": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Age": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Gender": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Expertise": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "YearsOfExperience": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "TeacherRating": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            }
+          }
+        },
+        "duplicates": {
+          "duplicate_full_rows": 0,
+          "duplicate_primary_keys": 0,
+          "duplicate_rows_ignoring_pk": 0
+        },
+        "data_types": {
+          "is_valid": true,
+          "issues": [],
+          "columns": {
+            "TeacherID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "TeacherName": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "Age": {
+              "actual_dtype": "int64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "Gender": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "Expertise": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "YearsOfExperience": {
+              "actual_dtype": "int64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "TeacherRating": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            }
+          }
+        },
+        "numerical_values": {
+          "total_invalid_values": 0,
+          "columns": {
+            "Age": {
+              "min_allowed": 18,
+              "max_allowed": 80,
+              "actual_min": 27.0,
+              "actual_max": 50.0,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            },
+            "YearsOfExperience": {
+              "min_allowed": 0,
+              "max_allowed": 60,
+              "actual_min": 1.0,
+              "actual_max": 24.0,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            },
+            "TeacherRating": {
+              "min_allowed": 1.0,
+              "max_allowed": 5.0,
+              "actual_min": 1.05,
+              "actual_max": 4.97,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            }
+          },
+          "cross_field_checks": {
+            "implied_start_age_lt_18": 0,
+            "implied_start_age_min": 22
+          }
+        },
+        "id_format_invalid_counts": {
+          "TeacherID": 0
+        }
+      },
+      "Courses": {
+        "row_count": 60,
+        "column_count": 8,
+        "missing_values": {
+          "total_null_cells": 0,
+          "total_sentinel_strings": 0,
+          "by_column": {
+            "CourseID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseName": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseCategory": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseType": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseLevel": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CoursePrice": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseDuration": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseRating": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            }
+          }
+        },
+        "duplicates": {
+          "duplicate_full_rows": 0,
+          "duplicate_primary_keys": 0,
+          "duplicate_rows_ignoring_pk": 0
+        },
+        "data_types": {
+          "is_valid": true,
+          "issues": [],
+          "columns": {
+            "CourseID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseName": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseCategory": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseType": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseLevel": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CoursePrice": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "CourseDuration": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "CourseRating": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            }
+          }
+        },
+        "numerical_values": {
+          "total_invalid_values": 0,
+          "columns": {
+            "CoursePrice": {
+              "min_allowed": 0.0,
+              "max_allowed": 10000.0,
+              "actual_min": 0.0,
+              "actual_max": 490.9,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            },
+            "CourseDuration": {
+              "min_allowed": 0.01,
+              "max_allowed": 1000.0,
+              "actual_min": 1.2,
+              "actual_max": 49.73,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            },
+            "CourseRating": {
+              "min_allowed": 1.0,
+              "max_allowed": 5.0,
+              "actual_min": 1.13,
+              "actual_max": 4.94,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            }
+          },
+          "cross_field_checks": {
+            "free_with_nonzero_price": 0,
+            "paid_with_zero_or_neg_price": 0
+          }
+        },
+        "id_format_invalid_counts": {
+          "CourseID": 0
+        }
+      },
+      "Transactions": {
+        "row_count": 10000,
+        "column_count": 7,
+        "missing_values": {
+          "total_null_cells": 0,
+          "total_sentinel_strings": 0,
+          "by_column": {
+            "TransactionID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "UserID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "TransactionDate": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Amount": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "PaymentMethod": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "TeacherID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            }
+          }
+        },
+        "duplicates": {
+          "duplicate_full_rows": 0,
+          "duplicate_primary_keys": 0,
+          "duplicate_rows_ignoring_pk": 0
+        },
+        "data_types": {
+          "is_valid": true,
+          "issues": [],
+          "columns": {
+            "TransactionID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "UserID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "TransactionDate": {
+              "actual_dtype": "datetime64[ns]",
+              "expected_kind": "datetime",
+              "is_valid": true
+            },
+            "Amount": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "PaymentMethod": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "TeacherID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            }
+          }
+        },
+        "numerical_values": {
+          "total_invalid_values": 0,
+          "columns": {
+            "Amount": {
+              "min_allowed": 0.0,
+              "max_allowed": 10000.0,
+              "actual_min": 0.0,
+              "actual_max": 490.9,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            }
+          },
+          "cross_field_checks": {}
+        },
+        "id_format_invalid_counts": {
+          "UserID": 0,
+          "TeacherID": 0,
+          "CourseID": 0,
+          "TransactionID": 0
+        },
+        "transaction_dates": {
+          "is_valid": true,
+          "invalid_or_nat_count": 0,
+          "min_date": "2025-01-01",
+          "max_date": "2025-12-30",
+          "unique_dates": 358,
+          "missing_calendar_dates_count": 7,
+          "missing_calendar_dates": [
+            "2025-01-31",
+            "2025-03-31",
+            "2025-05-31",
+            "2025-07-31",
+            "2025-08-31",
+            "2025-10-31",
+            "2025-12-31"
+          ]
+        }
+      }
+    },
+    "referential_integrity": {
+      "total_invalid_foreign_keys": 0,
+      "foreign_keys": {
+        "Transactions.UserID -> Users.UserID": {
+          "valid_count": 10000,
+          "invalid_count": 0,
+          "invalid_examples": []
+        },
+        "Transactions.CourseID -> Courses.CourseID": {
+          "valid_count": 10000,
+          "invalid_count": 0,
+          "invalid_examples": []
+        },
+        "Transactions.TeacherID -> Teachers.TeacherID": {
+          "valid_count": 10000,
+          "invalid_count": 0,
+          "invalid_examples": []
+        }
+      },
+      "repeat_user_course_pairs": 0,
+      "amount_vs_course_price_mismatches": 0
+    },
+    "domain_notes": {
+      "duplicate_course_name_rows": 4,
+      "duplicate_course_names": [
+        "Deep Learning",
+        "Natural Language Processing"
+      ],
+      "title_vs_level_mismatches": [
+        {
+          "CourseID": "CR00004",
+          "CourseName": "Advanced Python",
+          "CourseLevel": "Beginner"
+        },
+        {
+          "CourseID": "CR00006",
+          "CourseName": "Graphic Design Basics",
+          "CourseLevel": "Advanced"
+        },
+        {
+          "CourseID": "CR00052",
+          "CourseName": "JavaScript Mastery",
+          "CourseLevel": "Beginner"
+        },
+        {
+          "CourseID": "CR00053",
+          "CourseName": "React for Beginners",
+          "CourseLevel": "Advanced"
+        }
+      ],
+      "low_priced_paid_courses_under_10": [
+        {
+          "CourseID": "CR00028",
+          "CourseName": "Deep Learning",
+          "CoursePrice": 0.78
+        }
+      ],
+      "free_transactions_with_payment_method": 6403,
+      "minor_users_age_under_18": 433,
+      "power_users_9plus_tx": 454,
+      "top2_teacher_tx_count": 6086,
+      "top2_teacher_tx_pct": 60.86
+    },
+    "quality_scores": {
+      "weights": {
+        "completeness": 0.25,
+        "uniqueness": 0.2,
+        "validity": 0.25,
+        "consistency": 0.15,
+        "referential_integrity": 0.15
+      },
+      "formula": "Overall = 0.25*Completeness + 0.20*Uniqueness + 0.25*Validity + 0.15*Consistency + 0.15*ReferentialIntegrity",
+      "sheets": {
+        "Users": {
+          "Completeness": 100.0,
+          "Uniqueness": 100.0,
+          "Validity": 100.0,
+          "Consistency": 100.0,
+          "ReferentialIntegrity": 100.0,
+          "OverallScore": 100.0
+        },
+        "Teachers": {
+          "Completeness": 100.0,
+          "Uniqueness": 100.0,
+          "Validity": 100.0,
+          "Consistency": 100.0,
+          "ReferentialIntegrity": 100.0,
+          "OverallScore": 100.0
+        },
+        "Courses": {
+          "Completeness": 100.0,
+          "Uniqueness": 100.0,
+          "Validity": 100.0,
+          "Consistency": 100.0,
+          "ReferentialIntegrity": 100.0,
+          "OverallScore": 100.0
+        },
+        "Transactions": {
+          "Completeness": 100.0,
+          "Uniqueness": 100.0,
+          "Validity": 100.0,
+          "Consistency": 100.0,
+          "ReferentialIntegrity": 100.0,
+          "OverallScore": 100.0
+        }
+      },
+      "overall_workbook_score": 100.0
+    }
+  },
+  "cleaned_validation": {
+    "sheets": {
+      "Users": {
+        "row_count": 3000,
+        "column_count": 5,
+        "missing_values": {
+          "total_null_cells": 0,
+          "total_sentinel_strings": 0,
+          "by_column": {
+            "UserID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "UserName": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Age": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Gender": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Email": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            }
+          }
+        },
+        "duplicates": {
+          "duplicate_full_rows": 0,
+          "duplicate_primary_keys": 0,
+          "duplicate_rows_ignoring_pk": 0
+        },
+        "data_types": {
+          "is_valid": true,
+          "issues": [],
+          "columns": {
+            "UserID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "UserName": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "Age": {
+              "actual_dtype": "int64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "Gender": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "Email": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            }
+          }
+        },
+        "numerical_values": {
+          "total_invalid_values": 0,
+          "columns": {
+            "Age": {
+              "min_allowed": 13,
+              "max_allowed": 100,
+              "actual_min": 15.0,
+              "actual_max": 35.0,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            }
+          },
+          "cross_field_checks": {}
+        },
+        "id_format_invalid_counts": {
+          "UserID": 0
+        }
+      },
+      "Teachers": {
+        "row_count": 60,
+        "column_count": 7,
+        "missing_values": {
+          "total_null_cells": 0,
+          "total_sentinel_strings": 0,
+          "by_column": {
+            "TeacherID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "TeacherName": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Age": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Gender": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Expertise": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "YearsOfExperience": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "TeacherRating": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            }
+          }
+        },
+        "duplicates": {
+          "duplicate_full_rows": 0,
+          "duplicate_primary_keys": 0,
+          "duplicate_rows_ignoring_pk": 0
+        },
+        "data_types": {
+          "is_valid": true,
+          "issues": [],
+          "columns": {
+            "TeacherID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "TeacherName": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "Age": {
+              "actual_dtype": "int64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "Gender": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "Expertise": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "YearsOfExperience": {
+              "actual_dtype": "int64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "TeacherRating": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            }
+          }
+        },
+        "numerical_values": {
+          "total_invalid_values": 0,
+          "columns": {
+            "Age": {
+              "min_allowed": 18,
+              "max_allowed": 80,
+              "actual_min": 27.0,
+              "actual_max": 50.0,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            },
+            "YearsOfExperience": {
+              "min_allowed": 0,
+              "max_allowed": 60,
+              "actual_min": 1.0,
+              "actual_max": 24.0,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            },
+            "TeacherRating": {
+              "min_allowed": 1.0,
+              "max_allowed": 5.0,
+              "actual_min": 1.05,
+              "actual_max": 4.97,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            }
+          },
+          "cross_field_checks": {
+            "implied_start_age_lt_18": 0,
+            "implied_start_age_min": 22
+          }
+        },
+        "id_format_invalid_counts": {
+          "TeacherID": 0
+        }
+      },
+      "Courses": {
+        "row_count": 60,
+        "column_count": 8,
+        "missing_values": {
+          "total_null_cells": 0,
+          "total_sentinel_strings": 0,
+          "by_column": {
+            "CourseID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseName": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseCategory": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseType": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseLevel": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CoursePrice": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseDuration": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseRating": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            }
+          }
+        },
+        "duplicates": {
+          "duplicate_full_rows": 0,
+          "duplicate_primary_keys": 0,
+          "duplicate_rows_ignoring_pk": 0
+        },
+        "data_types": {
+          "is_valid": true,
+          "issues": [],
+          "columns": {
+            "CourseID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseName": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseCategory": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseType": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseLevel": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CoursePrice": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "CourseDuration": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "CourseRating": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            }
+          }
+        },
+        "numerical_values": {
+          "total_invalid_values": 0,
+          "columns": {
+            "CoursePrice": {
+              "min_allowed": 0.0,
+              "max_allowed": 10000.0,
+              "actual_min": 0.0,
+              "actual_max": 490.9,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            },
+            "CourseDuration": {
+              "min_allowed": 0.01,
+              "max_allowed": 1000.0,
+              "actual_min": 1.2,
+              "actual_max": 49.73,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            },
+            "CourseRating": {
+              "min_allowed": 1.0,
+              "max_allowed": 5.0,
+              "actual_min": 1.13,
+              "actual_max": 4.94,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            }
+          },
+          "cross_field_checks": {
+            "free_with_nonzero_price": 0,
+            "paid_with_zero_or_neg_price": 0
+          }
+        },
+        "id_format_invalid_counts": {
+          "CourseID": 0
+        }
+      },
+      "Transactions": {
+        "row_count": 10000,
+        "column_count": 7,
+        "missing_values": {
+          "total_null_cells": 0,
+          "total_sentinel_strings": 0,
+          "by_column": {
+            "TransactionID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "UserID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "CourseID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "TransactionDate": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "Amount": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "PaymentMethod": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            },
+            "TeacherID": {
+              "null_count": 0,
+              "sentinel_string_count": 0
+            }
+          }
+        },
+        "duplicates": {
+          "duplicate_full_rows": 0,
+          "duplicate_primary_keys": 0,
+          "duplicate_rows_ignoring_pk": 0
+        },
+        "data_types": {
+          "is_valid": true,
+          "issues": [],
+          "columns": {
+            "TransactionID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "UserID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "CourseID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "TransactionDate": {
+              "actual_dtype": "datetime64[ns]",
+              "expected_kind": "datetime",
+              "is_valid": true
+            },
+            "Amount": {
+              "actual_dtype": "float64",
+              "expected_kind": "numeric",
+              "is_valid": true
+            },
+            "PaymentMethod": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            },
+            "TeacherID": {
+              "actual_dtype": "object",
+              "expected_kind": "string",
+              "is_valid": true
+            }
+          }
+        },
+        "numerical_values": {
+          "total_invalid_values": 0,
+          "columns": {
+            "Amount": {
+              "min_allowed": 0.0,
+              "max_allowed": 10000.0,
+              "actual_min": 0.0,
+              "actual_max": 490.9,
+              "coerced_na_count": 0,
+              "negative_count": 0,
+              "below_min_count": 0,
+              "above_max_count": 0,
+              "invalid_count": 0
+            }
+          },
+          "cross_field_checks": {}
+        },
+        "id_format_invalid_counts": {
+          "UserID": 0,
+          "TeacherID": 0,
+          "CourseID": 0,
+          "TransactionID": 0
+        },
+        "transaction_dates": {
+          "is_valid": true,
+          "invalid_or_nat_count": 0,
+          "min_date": "2025-01-01",
+          "max_date": "2025-12-30",
+          "unique_dates": 358,
+          "missing_calendar_dates_count": 7,
+          "missing_calendar_dates": [
+            "2025-01-31",
+            "2025-03-31",
+            "2025-05-31",
+            "2025-07-31",
+            "2025-08-31",
+            "2025-10-31",
+            "2025-12-31"
+          ]
+        }
+      }
+    },
+    "referential_integrity": {
+      "total_invalid_foreign_keys": 0,
+      "foreign_keys": {
+        "Transactions.UserID -> Users.UserID": {
+          "valid_count": 10000,
+          "invalid_count": 0,
+          "invalid_examples": []
+        },
+        "Transactions.CourseID -> Courses.CourseID": {
+          "valid_count": 10000,
+          "invalid_count": 0,
+          "invalid_examples": []
+        },
+        "Transactions.TeacherID -> Teachers.TeacherID": {
+          "valid_count": 10000,
+          "invalid_count": 0,
+          "invalid_examples": []
+        }
+      },
+      "repeat_user_course_pairs": 0,
+      "amount_vs_course_price_mismatches": 0
+    },
+    "domain_notes": {
+      "duplicate_course_name_rows": 4,
+      "duplicate_course_names": [
+        "Deep Learning",
+        "Natural Language Processing"
+      ],
+      "title_vs_level_mismatches": [
+        {
+          "CourseID": "CR00004",
+          "CourseName": "Advanced Python",
+          "CourseLevel": "Beginner"
+        },
+        {
+          "CourseID": "CR00006",
+          "CourseName": "Graphic Design Basics",
+          "CourseLevel": "Advanced"
+        },
+        {
+          "CourseID": "CR00052",
+          "CourseName": "JavaScript Mastery",
+          "CourseLevel": "Beginner"
+        },
+        {
+          "CourseID": "CR00053",
+          "CourseName": "React for Beginners",
+          "CourseLevel": "Advanced"
+        }
+      ],
+      "low_priced_paid_courses_under_10": [
+        {
+          "CourseID": "CR00028",
+          "CourseName": "Deep Learning",
+          "CoursePrice": 0.78
+        }
+      ],
+      "free_transactions_with_payment_method": 6403,
+      "minor_users_age_under_18": 433,
+      "power_users_9plus_tx": 454,
+      "top2_teacher_tx_count": 6086,
+      "top2_teacher_tx_pct": 60.86
+    },
+    "quality_scores": {
+      "weights": {
+        "completeness": 0.25,
+        "uniqueness": 0.2,
+        "validity": 0.25,
+        "consistency": 0.15,
+        "referential_integrity": 0.15
+      },
+      "formula": "Overall = 0.25*Completeness + 0.20*Uniqueness + 0.25*Validity + 0.15*Consistency + 0.15*ReferentialIntegrity",
+      "sheets": {
+        "Users": {
+          "Completeness": 100.0,
+          "Uniqueness": 100.0,
+          "Validity": 100.0,
+          "Consistency": 100.0,
+          "ReferentialIntegrity": 100.0,
+          "OverallScore": 100.0
+        },
+        "Teachers": {
+          "Completeness": 100.0,
+          "Uniqueness": 100.0,
+          "Validity": 100.0,
+          "Consistency": 100.0,
+          "ReferentialIntegrity": 100.0,
+          "OverallScore": 100.0
+        },
+        "Courses": {
+          "Completeness": 100.0,
+          "Uniqueness": 100.0,
+          "Validity": 100.0,
+          "Consistency": 100.0,
+          "ReferentialIntegrity": 100.0,
+          "OverallScore": 100.0
+        },
+        "Transactions": {
+          "Completeness": 100.0,
+          "Uniqueness": 100.0,
+          "Validity": 100.0,
+          "Consistency": 100.0,
+          "ReferentialIntegrity": 100.0,
+          "OverallScore": 100.0
+        }
+      },
+      "overall_workbook_score": 100.0
+    }
+  },
+  "cleaning_operations": {
+    "Users": [
+      "Verified column headers (no whitespace changes needed)",
+      "Standardized string whitespace across text/ID columns (0 cells modified)",
+      "Normalized Email column to lowercase (0 cells modified)",
+      "Standardized categorical labels (0 cells modified)",
+      "Validated and enforced numeric column data types (no synthetic imputation)",
+      "Missing value check: 0 nulls found (no imputation or row drops required)",
+      "Exact duplicate row removal: 0 duplicate rows removed",
+      "Primary key uniqueness check on 'UserID': 0 duplicates remaining"
+    ],
+    "Teachers": [
+      "Verified column headers (no whitespace changes needed)",
+      "Standardized string whitespace across text/ID columns (0 cells modified)",
+      "Standardized categorical labels (0 cells modified)",
+      "Validated and enforced numeric column data types (no synthetic imputation)",
+      "Missing value check: 0 nulls found (no imputation or row drops required)",
+      "Exact duplicate row removal: 0 duplicate rows removed",
+      "Primary key uniqueness check on 'TeacherID': 0 duplicates remaining"
+    ],
+    "Courses": [
+      "Verified column headers (no whitespace changes needed)",
+      "Standardized string whitespace across text/ID columns (0 cells modified)",
+      "Standardized categorical labels (0 cells modified)",
+      "Validated and enforced numeric column data types (no synthetic imputation)",
+      "Missing value check: 0 nulls found (no imputation or row drops required)",
+      "Exact duplicate row removal: 0 duplicate rows removed",
+      "Primary key uniqueness check on 'CourseID': 0 duplicates remaining"
+    ],
+    "Transactions": [
+      "Verified column headers (no whitespace changes needed)",
+      "Standardized string whitespace across text/ID columns (0 cells modified)",
+      "Standardized categorical labels (0 cells modified)",
+      "Validated and enforced numeric column data types (no synthetic imputation)",
+      "Converted TransactionDate to datetime64[ns] (0 unparseable/NaT values)",
+      "Missing value check: 0 nulls found (no imputation or row drops required)",
+      "Exact duplicate row removal: 0 duplicate rows removed",
+      "Primary key uniqueness check on 'TransactionID': 0 duplicates remaining"
+    ]
+  },
+  "exported_files": {
+    "Users": "users_cleaned.csv",
+    "Teachers": "teachers_cleaned.csv",
+    "Courses": "courses_cleaned.csv",
+    "Transactions": "transactions_cleaned.csv",
+    "cleaned_workbook": "edupro_cleaned_data.xlsx",
+    "cleaning_log": "cleaning_log.csv",
+    "data_quality_excel": "data_quality_report.xlsx"
+  }
+}

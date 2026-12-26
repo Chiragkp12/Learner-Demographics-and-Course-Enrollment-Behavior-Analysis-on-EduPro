@@ -1,0 +1,36 @@
+{
+  "before_join_transactions": 10000,
+  "dimension_counts": {
+    "Users": 3000,
+    "Courses": 60,
+    "Teachers": 60
+  },
+  "joins": {
+    "Users_on_UserID": {
+      "rows_after": 10000,
+      "matched_rows": 10000,
+      "unmatched_rows": 0
+    },
+    "Courses_on_CourseID": {
+      "rows_after": 10000,
+      "matched_rows": 10000,
+      "unmatched_rows": 0
+    },
+    "Teachers_on_TeacherID": {
+      "rows_after": 10000,
+      "matched_rows": 10000,
+      "unmatched_rows": 0
+    }
+  },
+  "after_join_master_rows": 10000,
+  "after_join_master_cols": 36,
+  "row_count_preserved": true,
+  "duplicate_transaction_ids": 0,
+  "duplicate_user_course_pairs": 0,
+  "total_null_cells": 0,
+  "total_revenue_before": 911323.47,
+  "total_revenue_after": 911323.47,
+  "revenue_preserved": true,
+  "unmatched_total": 0,
+  "has_suffix_collisions": false
+}

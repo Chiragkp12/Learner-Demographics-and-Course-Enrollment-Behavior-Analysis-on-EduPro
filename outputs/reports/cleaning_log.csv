@@ -1,0 +1,31 @@
+DatasetName,ColumnName,IssueDetected,AffectedRecords,CleaningOperation,RecordsModified,RecordsRemoved,RemainingIssues
+Users,ALL_COLUMNS,Standardization / validation check,3000,Verified column headers (no whitespace changes needed),0,0,None
+Users,"UserID, UserName, Gender, Email",Formatting / dtype / integrity verification,3000,Standardized string whitespace across text/ID columns (0 cells modified),0,0,None
+Users,Email,Formatting / dtype / integrity verification,3000,Normalized Email column to lowercase (0 cells modified),0,0,None
+Users,Gender,Formatting / dtype / integrity verification,3000,Standardized categorical labels (0 cells modified),0,0,None
+Users,Age,Standardization / validation check,3000,Validated and enforced numeric column data types (no synthetic imputation),0,0,None
+Users,ALL_COLUMNS,Formatting / dtype / integrity verification,3000,Missing value check: 0 nulls found (no imputation or row drops required),0,0,None
+Users,ALL_COLUMNS,Formatting / dtype / integrity verification,3000,Exact duplicate row removal: 0 duplicate rows removed,0,0,None
+Users,UserID,Formatting / dtype / integrity verification,3000,Primary key uniqueness check on 'UserID': 0 duplicates remaining,0,0,433 minor learners (Age < 18)
+Teachers,ALL_COLUMNS,Standardization / validation check,60,Verified column headers (no whitespace changes needed),0,0,None
+Teachers,"TeacherID, TeacherName, Gender, Expertise",Formatting / dtype / integrity verification,60,Standardized string whitespace across text/ID columns (0 cells modified),0,0,None
+Teachers,"Gender, Expertise",Formatting / dtype / integrity verification,60,Standardized categorical labels (0 cells modified),0,0,None
+Teachers,"Age, YearsOfExperience, TeacherRating",Standardization / validation check,60,Validated and enforced numeric column data types (no synthetic imputation),0,0,None
+Teachers,ALL_COLUMNS,Formatting / dtype / integrity verification,60,Missing value check: 0 nulls found (no imputation or row drops required),0,0,None
+Teachers,ALL_COLUMNS,Formatting / dtype / integrity verification,60,Exact duplicate row removal: 0 duplicate rows removed,0,0,None
+Teachers,TeacherID,Formatting / dtype / integrity verification,60,Primary key uniqueness check on 'TeacherID': 0 duplicates remaining,0,0,TC00040 & TC00042 handle 60.86% of transactions
+Courses,ALL_COLUMNS,Standardization / validation check,60,Verified column headers (no whitespace changes needed),0,0,None
+Courses,"CourseID, CourseName, CourseCategory, CourseType, CourseLevel",Formatting / dtype / integrity verification,60,Standardized string whitespace across text/ID columns (0 cells modified),0,0,None
+Courses,"CourseCategory, CourseType, CourseLevel",Formatting / dtype / integrity verification,60,Standardized categorical labels (0 cells modified),0,0,None
+Courses,"CoursePrice, CourseDuration, CourseRating",Standardization / validation check,60,Validated and enforced numeric column data types (no synthetic imputation),0,0,None
+Courses,ALL_COLUMNS,Formatting / dtype / integrity verification,60,Missing value check: 0 nulls found (no imputation or row drops required),0,0,None
+Courses,ALL_COLUMNS,Formatting / dtype / integrity verification,60,Exact duplicate row removal: 0 duplicate rows removed,0,0,None
+Courses,CourseID,Formatting / dtype / integrity verification,60,Primary key uniqueness check on 'CourseID': 0 duplicates remaining,0,0,4 duplicate CourseName rows; 4 title-vs-level mismatches; CR00028 priced at 0.78
+Transactions,ALL_COLUMNS,Standardization / validation check,10000,Verified column headers (no whitespace changes needed),0,0,None
+Transactions,"TransactionID, UserID, CourseID, PaymentMethod, TeacherID",Formatting / dtype / integrity verification,10000,Standardized string whitespace across text/ID columns (0 cells modified),0,0,None
+Transactions,PaymentMethod,Formatting / dtype / integrity verification,10000,Standardized categorical labels (0 cells modified),0,0,None
+Transactions,Amount,Standardization / validation check,10000,Validated and enforced numeric column data types (no synthetic imputation),0,0,None
+Transactions,TransactionDate,Formatting / dtype / integrity verification,10000,Converted TransactionDate to datetime64[ns] (0 unparseable/NaT values),0,0,None
+Transactions,ALL_COLUMNS,Formatting / dtype / integrity verification,10000,Missing value check: 0 nulls found (no imputation or row drops required),0,0,None
+Transactions,ALL_COLUMNS,Formatting / dtype / integrity verification,10000,Exact duplicate row removal: 0 duplicate rows removed,0,0,None
+Transactions,TransactionID,Formatting / dtype / integrity verification,10000,Primary key uniqueness check on 'TransactionID': 0 duplicates remaining,0,0,7 missing 31st-of-month dates; 6403 Free tx with PaymentMethod; Top-2 teacher concentration (60.86%)

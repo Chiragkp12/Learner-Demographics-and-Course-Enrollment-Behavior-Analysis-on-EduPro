@@ -1,0 +1,1135 @@
+{
+  "demographics_vs_preferences": {
+    "age_group_vs_category": {
+      "counts": {
+        "15-17 (Minor / High School)": {
+          "Artificial Intelligence": 129,
+          "Business": 120,
+          "Cybersecurity": 121,
+          "Data Science": 114,
+          "Design": 120,
+          "Digital Marketing": 127,
+          "Finance": 136,
+          "Machine Learning": 120,
+          "Marketing": 126,
+          "Programming": 109,
+          "Project Management": 115,
+          "Web Development": 132
+        },
+        "18-24 (Young Adult / College)": {
+          "Artificial Intelligence": 276,
+          "Business": 265,
+          "Cybersecurity": 278,
+          "Data Science": 300,
+          "Design": 272,
+          "Digital Marketing": 263,
+          "Finance": 259,
+          "Machine Learning": 263,
+          "Marketing": 275,
+          "Programming": 274,
+          "Project Management": 260,
+          "Web Development": 287
+        },
+        "25-29 (Early Career)": {
+          "Artificial Intelligence": 200,
+          "Business": 204,
+          "Cybersecurity": 179,
+          "Data Science": 234,
+          "Design": 184,
+          "Digital Marketing": 190,
+          "Finance": 215,
+          "Machine Learning": 199,
+          "Marketing": 183,
+          "Programming": 196,
+          "Project Management": 190,
+          "Web Development": 200
+        },
+        "30-34 (Mid Career)": {
+          "Artificial Intelligence": 191,
+          "Business": 211,
+          "Cybersecurity": 202,
+          "Data Science": 230,
+          "Design": 211,
+          "Digital Marketing": 195,
+          "Finance": 220,
+          "Machine Learning": 196,
+          "Marketing": 195,
+          "Programming": 190,
+          "Project Management": 218,
+          "Web Development": 187
+        },
+        "35+ (Experienced)": {
+          "Artificial Intelligence": 33,
+          "Business": 33,
+          "Cybersecurity": 39,
+          "Data Science": 38,
+          "Design": 40,
+          "Digital Marketing": 33,
+          "Finance": 34,
+          "Machine Learning": 41,
+          "Marketing": 27,
+          "Programming": 37,
+          "Project Management": 46,
+          "Web Development": 38
+        }
+      },
+      "row_pct": {
+        "15-17 (Minor / High School)": {
+          "Artificial Intelligence": 8.78,
+          "Business": 8.17,
+          "Cybersecurity": 8.24,
+          "Data Science": 7.76,
+          "Design": 8.17,
+          "Digital Marketing": 8.65,
+          "Finance": 9.26,
+          "Machine Learning": 8.17,
+          "Marketing": 8.58,
+          "Programming": 7.42,
+          "Project Management": 7.83,
+          "Web Development": 8.99
+        },
+        "18-24 (Young Adult / College)": {
+          "Artificial Intelligence": 8.44,
+          "Business": 8.1,
+          "Cybersecurity": 8.5,
+          "Data Science": 9.17,
+          "Design": 8.31,
+          "Digital Marketing": 8.04,
+          "Finance": 7.92,
+          "Machine Learning": 8.04,
+          "Marketing": 8.4,
+          "Programming": 8.37,
+          "Project Management": 7.95,
+          "Web Development": 8.77
+        },
+        "25-29 (Early Career)": {
+          "Artificial Intelligence": 8.42,
+          "Business": 8.59,
+          "Cybersecurity": 7.54,
+          "Data Science": 9.86,
+          "Design": 7.75,
+          "Digital Marketing": 8.0,
+          "Finance": 9.06,
+          "Machine Learning": 8.38,
+          "Marketing": 7.71,
+          "Programming": 8.26,
+          "Project Management": 8.0,
+          "Web Development": 8.42
+        },
+        "30-34 (Mid Career)": {
+          "Artificial Intelligence": 7.81,
+          "Business": 8.63,
+          "Cybersecurity": 8.26,
+          "Data Science": 9.4,
+          "Design": 8.63,
+          "Digital Marketing": 7.97,
+          "Finance": 8.99,
+          "Machine Learning": 8.01,
+          "Marketing": 7.97,
+          "Programming": 7.77,
+          "Project Management": 8.91,
+          "Web Development": 7.65
+        },
+        "35+ (Experienced)": {
+          "Artificial Intelligence": 7.52,
+          "Business": 7.52,
+          "Cybersecurity": 8.88,
+          "Data Science": 8.66,
+          "Design": 9.11,
+          "Digital Marketing": 7.52,
+          "Finance": 7.74,
+          "Machine Learning": 9.34,
+          "Marketing": 6.15,
+          "Programming": 8.43,
+          "Project Management": 10.48,
+          "Web Development": 8.66
+        }
+      }
+    },
+    "gender_vs_category": {
+      "counts": {
+        "Female": {
+          "Artificial Intelligence": 413,
+          "Business": 418,
+          "Cybersecurity": 430,
+          "Data Science": 479,
+          "Design": 424,
+          "Digital Marketing": 417,
+          "Finance": 451,
+          "Machine Learning": 403,
+          "Marketing": 385,
+          "Programming": 420,
+          "Project Management": 425,
+          "Web Development": 413
+        },
+        "Male": {
+          "Artificial Intelligence": 416,
+          "Business": 415,
+          "Cybersecurity": 389,
+          "Data Science": 437,
+          "Design": 403,
+          "Digital Marketing": 391,
+          "Finance": 413,
+          "Machine Learning": 416,
+          "Marketing": 421,
+          "Programming": 386,
+          "Project Management": 404,
+          "Web Development": 431
+        }
+      },
+      "row_pct": {
+        "Female": {
+          "Artificial Intelligence": 8.13,
+          "Business": 8.23,
+          "Cybersecurity": 8.47,
+          "Data Science": 9.43,
+          "Design": 8.35,
+          "Digital Marketing": 8.21,
+          "Finance": 8.88,
+          "Machine Learning": 7.94,
+          "Marketing": 7.58,
+          "Programming": 8.27,
+          "Project Management": 8.37,
+          "Web Development": 8.13
+        },
+        "Male": {
+          "Artificial Intelligence": 8.45,
+          "Business": 8.43,
+          "Cybersecurity": 7.9,
+          "Data Science": 8.88,
+          "Design": 8.19,
+          "Digital Marketing": 7.94,
+          "Finance": 8.39,
+          "Machine Learning": 8.45,
+          "Marketing": 8.55,
+          "Programming": 7.84,
+          "Project Management": 8.21,
+          "Web Development": 8.76
+        }
+      }
+    },
+    "age_group_vs_level": {
+      "counts": {
+        "15-17 (Minor / High School)": {
+          "Advanced": 534,
+          "Beginner": 501,
+          "Intermediate": 434
+        },
+        "18-24 (Young Adult / College)": {
+          "Advanced": 1139,
+          "Beginner": 1184,
+          "Intermediate": 949
+        },
+        "25-29 (Early Career)": {
+          "Advanced": 804,
+          "Beginner": 875,
+          "Intermediate": 695
+        },
+        "30-34 (Mid Career)": {
+          "Advanced": 845,
+          "Beginner": 862,
+          "Intermediate": 739
+        },
+        "35+ (Experienced)": {
+          "Advanced": 153,
+          "Beginner": 151,
+          "Intermediate": 135
+        }
+      },
+      "row_pct": {
+        "15-17 (Minor / High School)": {
+          "Advanced": 36.35,
+          "Beginner": 34.1,
+          "Intermediate": 29.54
+        },
+        "18-24 (Young Adult / College)": {
+          "Advanced": 34.81,
+          "Beginner": 36.19,
+          "Intermediate": 29.0
+        },
+        "25-29 (Early Career)": {
+          "Advanced": 33.87,
+          "Beginner": 36.86,
+          "Intermediate": 29.28
+        },
+        "30-34 (Mid Career)": {
+          "Advanced": 34.55,
+          "Beginner": 35.24,
+          "Intermediate": 30.21
+        },
+        "35+ (Experienced)": {
+          "Advanced": 34.85,
+          "Beginner": 34.4,
+          "Intermediate": 30.75
+        }
+      }
+    },
+    "gender_vs_level": {
+      "counts": {
+        "Female": {
+          "Advanced": 1758,
+          "Beginner": 1811,
+          "Intermediate": 1509
+        },
+        "Male": {
+          "Advanced": 1717,
+          "Beginner": 1762,
+          "Intermediate": 1443
+        }
+      },
+      "row_pct": {
+        "Female": {
+          "Advanced": 34.62,
+          "Beginner": 35.66,
+          "Intermediate": 29.72
+        },
+        "Male": {
+          "Advanced": 34.88,
+          "Beginner": 35.8,
+          "Intermediate": 29.32
+        }
+      }
+    },
+    "age_group_vs_type": {
+      "counts": {
+        "15-17 (Minor / High School)": {
+          "Free": 907,
+          "Paid": 562
+        },
+        "18-24 (Young Adult / College)": {
+          "Free": 2113,
+          "Paid": 1159
+        },
+        "25-29 (Early Career)": {
+          "Free": 1516,
+          "Paid": 858
+        },
+        "30-34 (Mid Career)": {
+          "Free": 1580,
+          "Paid": 866
+        },
+        "35+ (Experienced)": {
+          "Free": 287,
+          "Paid": 152
+        }
+      },
+      "row_pct": {
+        "15-17 (Minor / High School)": {
+          "Free": 61.74,
+          "Paid": 38.26
+        },
+        "18-24 (Young Adult / College)": {
+          "Free": 64.58,
+          "Paid": 35.42
+        },
+        "25-29 (Early Career)": {
+          "Free": 63.86,
+          "Paid": 36.14
+        },
+        "30-34 (Mid Career)": {
+          "Free": 64.6,
+          "Paid": 35.4
+        },
+        "35+ (Experienced)": {
+          "Free": 65.38,
+          "Paid": 34.62
+        }
+      }
+    },
+    "gender_vs_type": {
+      "counts": {
+        "Female": {
+          "Free": 3261,
+          "Paid": 1817
+        },
+        "Male": {
+          "Free": 3142,
+          "Paid": 1780
+        }
+      },
+      "row_pct": {
+        "Female": {
+          "Free": 64.22,
+          "Paid": 35.78
+        },
+        "Male": {
+          "Free": 63.84,
+          "Paid": 36.16
+        }
+      }
+    }
+  },
+  "behavior": {
+    "avg_courses_per_learner": 3.3333,
+    "median_courses_per_learner": 1.0,
+    "single_course_learners": 1620,
+    "multiple_course_learners": 1380,
+    "highly_active_learners": 454,
+    "enrollment_gini": 0.5459,
+    "top_10pct_learner_enrollment_share_pct": 42.34,
+    "top_20pct_learner_enrollment_share_pct": 66.52,
+    "activity_segments": [
+      {
+        "Segment": "Single-course (1 tx)",
+        "Learners": 1620,
+        "LearnerPct": 54.0,
+        "TotalEnrollments": 1620,
+        "EnrollmentPct": 16.2,
+        "TotalSpend": 146374.94,
+        "SpendPct": 16.06
+      },
+      {
+        "Segment": "Moderate multi-course (2-4 tx)",
+        "Learners": 926,
+        "LearnerPct": 30.87,
+        "TotalEnrollments": 2294,
+        "EnrollmentPct": 22.94,
+        "TotalSpend": 198295.31,
+        "SpendPct": 21.76
+      },
+      {
+        "Segment": "Highly active / Power (9-16 tx)",
+        "Learners": 454,
+        "LearnerPct": 15.13,
+        "TotalEnrollments": 6086,
+        "EnrollmentPct": 60.86,
+        "TotalSpend": 566653.22,
+        "SpendPct": 62.18
+      }
+    ],
+    "monthly_by_cohort": [
+      {
+        "EnrollmentYearMonth": "2025-01",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 524,
+        "Revenue": 54170.47
+      },
+      {
+        "EnrollmentYearMonth": "2025-01",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 309,
+        "Revenue": 28869.23
+      },
+      {
+        "EnrollmentYearMonth": "2025-02",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 481,
+        "Revenue": 43476.15
+      },
+      {
+        "EnrollmentYearMonth": "2025-02",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 285,
+        "Revenue": 23507.69
+      },
+      {
+        "EnrollmentYearMonth": "2025-03",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 526,
+        "Revenue": 51386.95
+      },
+      {
+        "EnrollmentYearMonth": "2025-03",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 331,
+        "Revenue": 30232.67
+      },
+      {
+        "EnrollmentYearMonth": "2025-04",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 518,
+        "Revenue": 48185.01
+      },
+      {
+        "EnrollmentYearMonth": "2025-04",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 313,
+        "Revenue": 30471.47
+      },
+      {
+        "EnrollmentYearMonth": "2025-05",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 470,
+        "Revenue": 45151.4
+      },
+      {
+        "EnrollmentYearMonth": "2025-05",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 355,
+        "Revenue": 27132.45
+      },
+      {
+        "EnrollmentYearMonth": "2025-06",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 361,
+        "Revenue": 32481.58
+      },
+      {
+        "EnrollmentYearMonth": "2025-06",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 538,
+        "Revenue": 47984.15
+      },
+      {
+        "EnrollmentYearMonth": "2025-07",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 502,
+        "Revenue": 45334.08
+      },
+      {
+        "EnrollmentYearMonth": "2025-07",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 324,
+        "Revenue": 27047.73
+      },
+      {
+        "EnrollmentYearMonth": "2025-08",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 502,
+        "Revenue": 41118.6
+      },
+      {
+        "EnrollmentYearMonth": "2025-08",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 342,
+        "Revenue": 26483.9
+      },
+      {
+        "EnrollmentYearMonth": "2025-09",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 516,
+        "Revenue": 48634.9
+      },
+      {
+        "EnrollmentYearMonth": "2025-09",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 354,
+        "Revenue": 32416.15
+      },
+      {
+        "EnrollmentYearMonth": "2025-10",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 478,
+        "Revenue": 45991.41
+      },
+      {
+        "EnrollmentYearMonth": "2025-10",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 284,
+        "Revenue": 25295.6
+      },
+      {
+        "EnrollmentYearMonth": "2025-11",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 527,
+        "Revenue": 50341.24
+      },
+      {
+        "EnrollmentYearMonth": "2025-11",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 342,
+        "Revenue": 33011.7
+      },
+      {
+        "EnrollmentYearMonth": "2025-12",
+        "LearnerCohort": "Power User (9+ tx)",
+        "Enrollments": 504,
+        "Revenue": 44878.86
+      },
+      {
+        "EnrollmentYearMonth": "2025-12",
+        "LearnerCohort": "Standard User (1-4 tx)",
+        "Enrollments": 314,
+        "Revenue": 27720.08
+      }
+    ]
+  },
+  "teachers": {
+    "experience_stats": {
+      "mean": 6.28,
+      "median": 6.0,
+      "std": 4.72,
+      "min": 1,
+      "max": 24
+    },
+    "teacher_rating_stats": {
+      "mean": 3.12,
+      "median": 3.28,
+      "std": 0.95,
+      "min": 1.05,
+      "max": 4.97
+    },
+    "expertise_summary": [
+      {
+        "Expertise": "Cybersecurity",
+        "Teachers": 9,
+        "AvgExperience": 8.0,
+        "AvgTeacherRating": 3.47,
+        "TotalTransactions": 3450,
+        "TotalRevenue": 314216.4,
+        "AvgExpertiseMatchRate": 71.1
+      },
+      {
+        "Expertise": "Machine Learning",
+        "Teachers": 5,
+        "AvgExperience": 8.8,
+        "AvgTeacherRating": 4.23,
+        "TotalTransactions": 3303,
+        "TotalRevenue": 285836.84,
+        "AvgExpertiseMatchRate": 72.63
+      },
+      {
+        "Expertise": "Digital Marketing",
+        "Teachers": 11,
+        "AvgExperience": 5.36,
+        "AvgTeacherRating": 3.05,
+        "TotalTransactions": 479,
+        "TotalRevenue": 29949.94,
+        "AvgExpertiseMatchRate": 63.5
+      },
+      {
+        "Expertise": "Data Science",
+        "Teachers": 5,
+        "AvgExperience": 6.2,
+        "AvgTeacherRating": 3.03,
+        "TotalTransactions": 432,
+        "TotalRevenue": 34710.55,
+        "AvgExpertiseMatchRate": 77.02
+      },
+      {
+        "Expertise": "Finance",
+        "Teachers": 6,
+        "AvgExperience": 5.33,
+        "AvgTeacherRating": 3.26,
+        "TotalTransactions": 410,
+        "TotalRevenue": 12691.29,
+        "AvgExpertiseMatchRate": 71.89
+      },
+      {
+        "Expertise": "Artificial Intelligence",
+        "Teachers": 6,
+        "AvgExperience": 5.5,
+        "AvgTeacherRating": 3.17,
+        "TotalTransactions": 389,
+        "TotalRevenue": 83573.33,
+        "AvgExpertiseMatchRate": 81.47
+      },
+      {
+        "Expertise": "Project Management",
+        "Teachers": 5,
+        "AvgExperience": 6.2,
+        "AvgTeacherRating": 2.66,
+        "TotalTransactions": 368,
+        "TotalRevenue": 62540.91,
+        "AvgExpertiseMatchRate": 80.81
+      },
+      {
+        "Expertise": "Web Development",
+        "Teachers": 5,
+        "AvgExperience": 4.0,
+        "AvgTeacherRating": 2.51,
+        "TotalTransactions": 344,
+        "TotalRevenue": 9713.48,
+        "AvgExpertiseMatchRate": 68.97
+      },
+      {
+        "Expertise": "Design",
+        "Teachers": 4,
+        "AvgExperience": 5.5,
+        "AvgTeacherRating": 2.29,
+        "TotalTransactions": 324,
+        "TotalRevenue": 16486.4,
+        "AvgExpertiseMatchRate": 80.81
+      },
+      {
+        "Expertise": "Business",
+        "Teachers": 2,
+        "AvgExperience": 7.5,
+        "AvgTeacherRating": 2.24,
+        "TotalTransactions": 258,
+        "TotalRevenue": 47876.23,
+        "AvgExpertiseMatchRate": 84.2
+      },
+      {
+        "Expertise": "Programming",
+        "Teachers": 1,
+        "AvgExperience": 9.0,
+        "AvgTeacherRating": 3.95,
+        "TotalTransactions": 123,
+        "TotalRevenue": 11163.13,
+        "AvgExpertiseMatchRate": 97.56
+      },
+      {
+        "Expertise": "Marketing",
+        "Teachers": 1,
+        "AvgExperience": 9.0,
+        "AvgTeacherRating": 4.29,
+        "TotalTransactions": 120,
+        "TotalRevenue": 2564.97,
+        "AvgExpertiseMatchRate": 92.5
+      }
+    ],
+    "dominant_vs_other_split": [
+      {
+        "IsDominantTeacher": false,
+        "Teachers": 58,
+        "AvgExperience": 5.72,
+        "AvgTeacherRating": 3.07,
+        "TotalTransactions": 3914,
+        "MedianTxPerTeacher": 55.0,
+        "MeanTxPerTeacher": 67.48,
+        "TotalRevenue": 344670.25,
+        "AvgExpertiseMatchRate": 75.96,
+        "Group": "Other 58 Teachers"
+      },
+      {
+        "IsDominantTeacher": true,
+        "Teachers": 2,
+        "AvgExperience": 22.5,
+        "AvgTeacherRating": 4.78,
+        "TotalTransactions": 6086,
+        "MedianTxPerTeacher": 3043.0,
+        "MeanTxPerTeacher": 3043.0,
+        "TotalRevenue": 566653.22,
+        "AvgExpertiseMatchRate": 15.82,
+        "Group": "Top 2 Dominant (TC00040, TC00042)"
+      }
+    ],
+    "top_10_teachers": [
+      {
+        "TeacherID": "TC00042",
+        "TeacherName": "Yolanda Levine",
+        "Expertise": "Machine Learning",
+        "YearsOfExperience": 21,
+        "TeacherRating": 4.97,
+        "TotalTransactions": 3061,
+        "UniqueCourses": 55,
+        "TotalRevenue": 281719.73,
+        "ExpertiseMatchRate": 15.94
+      },
+      {
+        "TeacherID": "TC00040",
+        "TeacherName": "Kimberly Miller",
+        "Expertise": "Cybersecurity",
+        "YearsOfExperience": 24,
+        "TeacherRating": 4.58,
+        "TotalTransactions": 3025,
+        "UniqueCourses": 55,
+        "TotalRevenue": 284933.49,
+        "ExpertiseMatchRate": 15.7
+      },
+      {
+        "TeacherID": "TC00031",
+        "TeacherName": "Brenda Mercer",
+        "Expertise": "Cybersecurity",
+        "YearsOfExperience": 1,
+        "TeacherRating": 1.86,
+        "TotalTransactions": 164,
+        "UniqueCourses": 15,
+        "TotalRevenue": 9226.36,
+        "ExpertiseMatchRate": 89.02
+      },
+      {
+        "TeacherID": "TC00028",
+        "TeacherName": "Timothy Bailey",
+        "Expertise": "Business",
+        "YearsOfExperience": 3,
+        "TeacherRating": 1.06,
+        "TotalTransactions": 161,
+        "UniqueCourses": 16,
+        "TotalRevenue": 31102.99,
+        "ExpertiseMatchRate": 90.06
+      },
+      {
+        "TeacherID": "TC00058",
+        "TeacherName": "Andrew Anderson",
+        "Expertise": "Web Development",
+        "YearsOfExperience": 7,
+        "TeacherRating": 3.71,
+        "TotalTransactions": 138,
+        "UniqueCourses": 10,
+        "TotalRevenue": 5515.21,
+        "ExpertiseMatchRate": 92.75
+      },
+      {
+        "TeacherID": "TC00033",
+        "TeacherName": "Wesley Garcia",
+        "Expertise": "Design",
+        "YearsOfExperience": 12,
+        "TeacherRating": 4.04,
+        "TotalTransactions": 137,
+        "UniqueCourses": 8,
+        "TotalRevenue": 9539.04,
+        "ExpertiseMatchRate": 95.62
+      },
+      {
+        "TeacherID": "TC00027",
+        "TeacherName": "Laurie Michael",
+        "Expertise": "Artificial Intelligence",
+        "YearsOfExperience": 3,
+        "TeacherRating": 1.55,
+        "TotalTransactions": 133,
+        "UniqueCourses": 13,
+        "TotalRevenue": 29723.74,
+        "ExpertiseMatchRate": 89.47
+      },
+      {
+        "TeacherID": "TC00008",
+        "TeacherName": "Steven Walker",
+        "Expertise": "Data Science",
+        "YearsOfExperience": 15,
+        "TeacherRating": 3.54,
+        "TotalTransactions": 133,
+        "UniqueCourses": 9,
+        "TotalRevenue": 11851.45,
+        "ExpertiseMatchRate": 91.73
+      },
+      {
+        "TeacherID": "TC00056",
+        "TeacherName": "Alexis Everett",
+        "Expertise": "Programming",
+        "YearsOfExperience": 9,
+        "TeacherRating": 3.95,
+        "TotalTransactions": 123,
+        "UniqueCourses": 8,
+        "TotalRevenue": 11163.13,
+        "ExpertiseMatchRate": 97.56
+      },
+      {
+        "TeacherID": "TC00053",
+        "TeacherName": "Aaron Kirby",
+        "Expertise": "Marketing",
+        "YearsOfExperience": 9,
+        "TeacherRating": 4.29,
+        "TotalTransactions": 120,
+        "UniqueCourses": 9,
+        "TotalRevenue": 2564.97,
+        "ExpertiseMatchRate": 92.5
+      }
+    ],
+    "bottom_10_teachers": [
+      {
+        "TeacherID": "TC00013",
+        "TeacherName": "Brian Carrillo",
+        "Expertise": "Digital Marketing",
+        "YearsOfExperience": 6,
+        "TeacherRating": 3.42,
+        "TotalTransactions": 23,
+        "UniqueCourses": 14,
+        "TotalRevenue": 817.35,
+        "ExpertiseMatchRate": 47.83
+      },
+      {
+        "TeacherID": "TC00050",
+        "TeacherName": "Alexander Williams",
+        "Expertise": "Digital Marketing",
+        "YearsOfExperience": 3,
+        "TeacherRating": 3.41,
+        "TotalTransactions": 24,
+        "UniqueCourses": 15,
+        "TotalRevenue": 1508.67,
+        "ExpertiseMatchRate": 45.83
+      },
+      {
+        "TeacherID": "TC00020",
+        "TeacherName": "Tara Reynolds",
+        "Expertise": "Digital Marketing",
+        "YearsOfExperience": 10,
+        "TeacherRating": 3.23,
+        "TotalTransactions": 25,
+        "UniqueCourses": 14,
+        "TotalRevenue": 774.08,
+        "ExpertiseMatchRate": 48.0
+      },
+      {
+        "TeacherID": "TC00012",
+        "TeacherName": "Christopher Nelson",
+        "Expertise": "Cybersecurity",
+        "YearsOfExperience": 2,
+        "TeacherRating": 3.85,
+        "TotalTransactions": 26,
+        "UniqueCourses": 9,
+        "TotalRevenue": 1655.15,
+        "ExpertiseMatchRate": 80.77
+      },
+      {
+        "TeacherID": "TC00046",
+        "TeacherName": "Brent Walters",
+        "Expertise": "Cybersecurity",
+        "YearsOfExperience": 6,
+        "TeacherRating": 3.87,
+        "TotalTransactions": 31,
+        "UniqueCourses": 9,
+        "TotalRevenue": 2744.27,
+        "ExpertiseMatchRate": 87.1
+      },
+      {
+        "TeacherID": "TC00048",
+        "TeacherName": "Theresa Gonzalez",
+        "Expertise": "Finance",
+        "YearsOfExperience": 7,
+        "TeacherRating": 3.18,
+        "TotalTransactions": 33,
+        "UniqueCourses": 15,
+        "TotalRevenue": 462.93,
+        "ExpertiseMatchRate": 54.55
+      },
+      {
+        "TeacherID": "TC00019",
+        "TeacherName": "Tommy Haynes",
+        "Expertise": "Digital Marketing",
+        "YearsOfExperience": 8,
+        "TeacherRating": 3.4,
+        "TotalTransactions": 35,
+        "UniqueCourses": 17,
+        "TotalRevenue": 1839.53,
+        "ExpertiseMatchRate": 54.29
+      },
+      {
+        "TeacherID": "TC00001",
+        "TeacherName": "Leonard Montgomery",
+        "Expertise": "Cybersecurity",
+        "YearsOfExperience": 6,
+        "TeacherRating": 3.24,
+        "TotalTransactions": 36,
+        "UniqueCourses": 15,
+        "TotalRevenue": 2024.4,
+        "ExpertiseMatchRate": 66.67
+      },
+      {
+        "TeacherID": "TC00032",
+        "TeacherName": "James Holder",
+        "Expertise": "Cybersecurity",
+        "YearsOfExperience": 1,
+        "TeacherRating": 3.11,
+        "TotalTransactions": 36,
+        "UniqueCourses": 15,
+        "TotalRevenue": 2400.2,
+        "ExpertiseMatchRate": 63.89
+      },
+      {
+        "TeacherID": "TC00055",
+        "TeacherName": "Alison Wilson",
+        "Expertise": "Cybersecurity",
+        "YearsOfExperience": 12,
+        "TeacherRating": 3.53,
+        "TotalTransactions": 37,
+        "UniqueCourses": 8,
+        "TotalRevenue": 4212.1,
+        "ExpertiseMatchRate": 89.19
+      }
+    ],
+    "overall_expertise_match_pct": 41.11,
+    "other_58_expertise_match_pct": 80.43
+  },
+  "transactions": {
+    "summary": {
+      "total_transactions": 10000,
+      "paid_transactions": 3597,
+      "paid_share_pct": 35.97,
+      "free_transactions": 6403,
+      "free_share_pct": 64.03,
+      "total_revenue": 911323.47,
+      "avg_tx_value_all": 91.13,
+      "avg_tx_value_paid": 253.36,
+      "median_tx_value_paid": 285.05,
+      "std_tx_value_paid": 152.26,
+      "min_tx_value_paid": 0.78,
+      "max_tx_value_paid": 490.9
+    },
+    "payment_summary": [
+      {
+        "PaymentMethod": "Bank Transfer",
+        "CourseType": "Free",
+        "Transactions": 2083,
+        "Revenue": 0.0
+      },
+      {
+        "PaymentMethod": "Bank Transfer",
+        "CourseType": "Paid",
+        "Transactions": 1195,
+        "Revenue": 305052.21
+      },
+      {
+        "PaymentMethod": "Credit Card",
+        "CourseType": "Free",
+        "Transactions": 2123,
+        "Revenue": 0.0
+      },
+      {
+        "PaymentMethod": "Credit Card",
+        "CourseType": "Paid",
+        "Transactions": 1210,
+        "Revenue": 300690.52
+      },
+      {
+        "PaymentMethod": "PayPal",
+        "CourseType": "Free",
+        "Transactions": 2197,
+        "Revenue": 0.0
+      },
+      {
+        "PaymentMethod": "PayPal",
+        "CourseType": "Paid",
+        "Transactions": 1192,
+        "Revenue": 305580.74
+      }
+    ],
+    "monthly_revenue": [
+      {
+        "EnrollmentYearMonth": "2025-01",
+        "Transactions": 833,
+        "ObservedDays": 30,
+        "PaidTx": 313,
+        "FreeTx": 520,
+        "TotalRevenue": 83039.7,
+        "AvgDailyRevenue": 2767.99,
+        "AvgPaidTxValue": 265.3
+      },
+      {
+        "EnrollmentYearMonth": "2025-02",
+        "Transactions": 766,
+        "ObservedDays": 28,
+        "PaidTx": 260,
+        "FreeTx": 506,
+        "TotalRevenue": 66983.84,
+        "AvgDailyRevenue": 2392.28,
+        "AvgPaidTxValue": 257.63
+      },
+      {
+        "EnrollmentYearMonth": "2025-03",
+        "Transactions": 857,
+        "ObservedDays": 30,
+        "PaidTx": 327,
+        "FreeTx": 530,
+        "TotalRevenue": 81619.62,
+        "AvgDailyRevenue": 2720.65,
+        "AvgPaidTxValue": 249.6
+      },
+      {
+        "EnrollmentYearMonth": "2025-04",
+        "Transactions": 831,
+        "ObservedDays": 30,
+        "PaidTx": 300,
+        "FreeTx": 531,
+        "TotalRevenue": 78656.48,
+        "AvgDailyRevenue": 2621.88,
+        "AvgPaidTxValue": 262.19
+      },
+      {
+        "EnrollmentYearMonth": "2025-05",
+        "Transactions": 825,
+        "ObservedDays": 30,
+        "PaidTx": 299,
+        "FreeTx": 526,
+        "TotalRevenue": 72283.85,
+        "AvgDailyRevenue": 2409.46,
+        "AvgPaidTxValue": 241.75
+      },
+      {
+        "EnrollmentYearMonth": "2025-06",
+        "Transactions": 899,
+        "ObservedDays": 30,
+        "PaidTx": 342,
+        "FreeTx": 557,
+        "TotalRevenue": 80465.73,
+        "AvgDailyRevenue": 2682.19,
+        "AvgPaidTxValue": 235.28
+      },
+      {
+        "EnrollmentYearMonth": "2025-07",
+        "Transactions": 826,
+        "ObservedDays": 30,
+        "PaidTx": 291,
+        "FreeTx": 535,
+        "TotalRevenue": 72381.81,
+        "AvgDailyRevenue": 2412.73,
+        "AvgPaidTxValue": 248.73
+      },
+      {
+        "EnrollmentYearMonth": "2025-08",
+        "Transactions": 844,
+        "ObservedDays": 30,
+        "PaidTx": 274,
+        "FreeTx": 570,
+        "TotalRevenue": 67602.5,
+        "AvgDailyRevenue": 2253.42,
+        "AvgPaidTxValue": 246.72
+      },
+      {
+        "EnrollmentYearMonth": "2025-09",
+        "Transactions": 870,
+        "ObservedDays": 30,
+        "PaidTx": 313,
+        "FreeTx": 557,
+        "TotalRevenue": 81051.05,
+        "AvgDailyRevenue": 2701.7,
+        "AvgPaidTxValue": 258.95
+      },
+      {
+        "EnrollmentYearMonth": "2025-10",
+        "Transactions": 762,
+        "ObservedDays": 30,
+        "PaidTx": 272,
+        "FreeTx": 490,
+        "TotalRevenue": 71287.01,
+        "AvgDailyRevenue": 2376.23,
+        "AvgPaidTxValue": 262.08
+      },
+      {
+        "EnrollmentYearMonth": "2025-11",
+        "Transactions": 869,
+        "ObservedDays": 30,
+        "PaidTx": 322,
+        "FreeTx": 547,
+        "TotalRevenue": 83352.94,
+        "AvgDailyRevenue": 2778.43,
+        "AvgPaidTxValue": 258.86
+      },
+      {
+        "EnrollmentYearMonth": "2025-12",
+        "Transactions": 818,
+        "ObservedDays": 30,
+        "PaidTx": 284,
+        "FreeTx": 534,
+        "TotalRevenue": 72598.94,
+        "AvgDailyRevenue": 2419.96,
+        "AvgPaidTxValue": 255.63
+      }
+    ],
+    "price_tier_summary": [
+      {
+        "CoursePriceCategory": "Free",
+        "Transactions": 6403,
+        "TotalRevenue": 0.0,
+        "AvgAmount": 0.0,
+        "TxSharePct": 64.03,
+        "RevSharePct": 0.0
+      },
+      {
+        "CoursePriceCategory": "High (>300)",
+        "Transactions": 1474,
+        "TotalRevenue": 592480.04,
+        "AvgAmount": 401.95,
+        "TxSharePct": 14.74,
+        "RevSharePct": 65.01
+      },
+      {
+        "CoursePriceCategory": "Low (<150)",
+        "Transactions": 1179,
+        "TotalRevenue": 79328.55,
+        "AvgAmount": 67.28,
+        "TxSharePct": 11.79,
+        "RevSharePct": 8.7
+      },
+      {
+        "CoursePriceCategory": "Medium (150-300)",
+        "Transactions": 944,
+        "TotalRevenue": 239514.88,
+        "AvgAmount": 253.72,
+        "TxSharePct": 9.44,
+        "RevSharePct": 26.28
+      }
+    ]
+  }
+}

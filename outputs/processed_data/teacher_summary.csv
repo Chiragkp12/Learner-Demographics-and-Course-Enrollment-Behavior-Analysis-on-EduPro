@@ -1,0 +1,61 @@
+TeacherID,TeacherName,Age,Gender,Expertise,YearsOfExperience,TeacherRating,TotalTransactions,UniqueLearners,UniqueCourses,UniqueCategories,PaidTransactions,FreeTransactions,TotalRevenue,ExpertiseMatchedTx,ExpertiseMatchRate,IsDominantTeacher
+TC00001,Leonard Montgomery,44,Female,Cybersecurity,6,3.24,36,35,15,5,9,27,2024.4,24,66.67,False
+TC00002,Jill Day,32,Female,Digital Marketing,9,4.14,68,67,9,2,26,42,5392.98,62,91.18,False
+TC00003,Amber Torres,32,Male,Design,4,1.56,59,59,15,4,10,49,2879.93,43,72.88,False
+TC00004,Kristi Scott,34,Female,Machine Learning,9,4.39,47,46,8,2,9,38,616.53,41,87.23,False
+TC00005,David Williams,34,Male,Finance,2,3.11,47,46,18,5,13,34,1508.17,30,63.83,False
+TC00006,Rebecca Webb,49,Male,Cybersecurity,14,3.36,48,48,15,5,7,41,2047.08,31,64.58,False
+TC00007,Angela Beard,28,Female,Machine Learning,6,4.36,49,47,9,2,10,39,2119.7,42,85.71,False
+TC00008,Steven Walker,41,Male,Data Science,15,3.54,133,118,9,2,53,80,11851.45,122,91.73,False
+TC00009,Alexander Tucker,49,Female,Project Management,2,2.22,58,57,15,4,29,29,9835.72,39,67.24,False
+TC00010,Frances Sanchez,29,Male,Data Science,1,2.18,81,80,17,4,26,55,5726.94,62,76.54,False
+TC00011,Carol Edwards,37,Female,Artificial Intelligence,8,3.55,46,41,9,2,36,10,10220.18,39,84.78,False
+TC00012,Christopher Nelson,48,Female,Cybersecurity,2,3.85,26,26,9,2,4,22,1655.15,21,80.77,False
+TC00013,Brian Carrillo,35,Female,Digital Marketing,6,3.42,23,23,14,5,5,18,817.35,11,47.83,False
+TC00014,Susan Randolph,49,Male,Project Management,3,2.45,57,57,13,4,29,28,9745.09,47,82.46,False
+TC00015,John Armstrong,43,Male,Data Science,7,3.07,61,60,20,5,19,42,4451.16,39,63.93,False
+TC00016,David Carlson,33,Male,Data Science,1,2.92,108,107,17,4,38,70,7610.6,88,81.48,False
+TC00017,Brian Perez,36,Male,Digital Marketing,4,2.33,51,51,17,4,10,41,2621.86,29,56.86,False
+TC00018,Kari Pierce,47,Female,Project Management,11,4.28,93,89,8,2,54,39,18621.84,89,95.7,False
+TC00019,Tommy Haynes,35,Male,Digital Marketing,8,3.4,35,35,17,5,7,28,1839.53,19,54.29,False
+TC00020,Tara Reynolds,44,Female,Digital Marketing,10,3.23,25,25,14,4,6,19,774.08,12,48.0,False
+TC00021,Adam Holmes,34,Female,Machine Learning,2,3.99,51,51,9,2,15,36,824.08,47,92.16,False
+TC00022,John Holmes,33,Male,Digital Marketing,3,2.5,42,42,16,4,12,30,2434.94,28,66.67,False
+TC00023,Robert Mack,32,Male,Finance,4,2.99,95,94,18,4,30,65,3299.98,74,77.89,False
+TC00024,Michael Kim,40,Male,Digital Marketing,6,4.22,57,52,8,2,26,31,5215.17,53,92.98,False
+TC00025,Justin Pham,29,Male,Web Development,4,2.17,48,48,15,4,9,39,363.94,27,56.25,False
+TC00026,Patrick Wilson,29,Male,Web Development,1,2.83,51,49,15,4,15,36,1518.35,35,68.63,False
+TC00027,Laurie Michael,44,Female,Artificial Intelligence,3,1.55,133,131,13,4,94,39,29723.74,119,89.47,False
+TC00028,Timothy Bailey,27,Female,Business,3,1.06,161,160,16,4,83,78,31102.99,145,90.06,False
+TC00029,David Webb,50,Male,Artificial Intelligence,2,3.1,66,62,18,5,37,29,11323.98,45,68.18,False
+TC00030,David Aguirre,50,Male,Artificial Intelligence,6,3.01,54,54,17,5,36,18,10969.24,37,68.52,False
+TC00031,Brenda Mercer,47,Female,Cybersecurity,1,1.86,164,164,15,4,26,138,9226.36,146,89.02,False
+TC00032,James Holder,44,Male,Cybersecurity,1,3.11,36,35,15,5,9,27,2400.2,23,63.89,False
+TC00033,Wesley Garcia,39,Female,Design,12,4.04,137,128,8,2,33,104,9539.04,131,95.62,False
+TC00034,Brandon Dawson,38,Male,Web Development,3,2.79,51,51,15,4,16,35,648.6,33,64.71,False
+TC00035,Sharon Jackson,27,Male,Digital Marketing,5,3.13,38,38,14,5,14,24,2941.46,24,63.16,False
+TC00036,Brenda Mclean,28,Male,Digital Marketing,4,1.39,46,46,15,4,12,34,2598.27,33,71.74,False
+TC00037,Debra Escobar,47,Male,Finance,8,4.39,117,110,10,2,45,72,5055.79,111,94.87,False
+TC00038,Jeffrey Clark,43,Male,Digital Marketing,1,2.38,70,70,18,4,22,48,3805.63,42,60.0,False
+TC00039,Elizabeth Bishop,34,Male,Finance,7,3.31,41,40,16,5,6,35,741.58,25,60.98,False
+TC00040,Kimberly Miller,49,Male,Cybersecurity,24,4.58,3025,454,55,11,1079,1946,284933.49,475,15.7,True
+TC00041,Kevin Simpson,46,Male,Artificial Intelligence,7,3.55,44,44,7,2,30,14,9785.05,40,90.91,False
+TC00042,Yolanda Levine,49,Female,Machine Learning,21,4.97,3061,454,55,11,1157,1904,281719.73,488,15.94,True
+TC00043,John Williams,30,Female,Project Management,1,1.05,68,68,14,4,29,39,8800.9,48,70.59,False
+TC00044,Barbara Maynard,27,Male,Finance,4,2.61,77,77,14,4,20,57,1622.84,61,79.22,False
+TC00045,Emily Gutierrez,28,Female,Web Development,5,1.07,56,56,17,4,18,38,1667.38,35,62.5,False
+TC00046,Brent Walters,33,Male,Cybersecurity,6,3.87,31,31,9,2,7,24,2744.27,27,87.1,False
+TC00047,Brad Griffin,27,Male,Design,4,1.79,65,64,14,4,12,53,2961.17,49,75.38,False
+TC00048,Theresa Gonzalez,30,Male,Finance,7,3.18,33,33,15,5,7,26,462.93,18,54.55,False
+TC00049,Valerie Wiley,46,Female,Machine Learning,6,3.46,95,92,16,5,23,72,556.8,78,82.11,False
+TC00050,Alexander Williams,32,Female,Digital Marketing,3,3.41,24,24,15,5,8,16,1508.67,11,45.83,False
+TC00051,John Obrien,36,Female,Design,2,1.77,63,63,14,4,5,58,1106.26,50,79.37,False
+TC00052,Susan Johnson,34,Female,Business,12,3.43,97,92,19,5,48,49,16773.24,76,78.35,False
+TC00053,Aaron Kirby,35,Male,Marketing,9,4.29,120,116,9,2,7,113,2564.97,111,92.5,False
+TC00054,Shelby Patrick,40,Female,Artificial Intelligence,7,4.28,46,44,9,2,33,13,11551.14,40,86.96,False
+TC00055,Alison Wilson,47,Female,Cybersecurity,12,3.53,37,37,8,2,11,26,4212.1,33,89.19,False
+TC00056,Alexis Everett,35,Female,Programming,9,3.95,123,106,8,2,24,99,11163.13,120,97.56,False
+TC00057,Brittany Scott,44,Male,Data Science,7,3.44,49,48,15,5,22,27,5070.4,35,71.43,False
+TC00058,Andrew Anderson,49,Male,Web Development,7,3.71,138,121,10,2,58,80,5515.21,128,92.75,False
+TC00059,Noah Stewart,48,Female,Cybersecurity,6,3.82,47,47,10,2,13,34,4973.35,39,82.98,False
+TC00060,Benjamin Gray,48,Female,Project Management,14,3.32,92,88,15,5,46,46,15537.36,81,88.04,False

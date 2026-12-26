@@ -1,0 +1,446 @@
+{
+  "descriptive": {
+    "Learner Age (n=3,000)": {
+      "n": 3000,
+      "mean": 24.9743,
+      "median": 25.0,
+      "mode": [
+        19.0
+      ],
+      "std": 6.0465,
+      "variance": 36.5599,
+      "min": 15.0,
+      "q1": 20.0,
+      "q3": 30.0,
+      "iqr": 10.0,
+      "max": 35.0,
+      "skewness": -0.02,
+      "kurtosis": -1.2098
+    },
+    "Course Price \u2014 All (n=60)": {
+      "n": 60,
+      "mean": 92.9863,
+      "median": 0.0,
+      "mode": [
+        0.0
+      ],
+      "std": 153.6015,
+      "variance": 23593.4228,
+      "min": 0.0,
+      "q1": 0.0,
+      "q3": 133.615,
+      "iqr": 133.615,
+      "max": 490.9,
+      "skewness": 1.423,
+      "kurtosis": 0.5914
+    },
+    "Course Price \u2014 Paid Only (n=22)": {
+      "n": 22,
+      "mean": 253.5991,
+      "median": 280.71,
+      "mode": [
+        0.78,
+        37.89,
+        53.86
+      ],
+      "std": 153.6732,
+      "variance": 23615.4505,
+      "min": 0.78,
+      "q1": 118.02,
+      "q3": 345.685,
+      "iqr": 227.665,
+      "max": 490.9,
+      "skewness": -0.0785,
+      "kurtosis": -1.1498
+    },
+    "Course Rating (n=60)": {
+      "n": 60,
+      "mean": 3.0978,
+      "median": 3.065,
+      "mode": [
+        3.15,
+        3.64,
+        3.89
+      ],
+      "std": 1.1712,
+      "variance": 1.3718,
+      "min": 1.13,
+      "q1": 2.1075,
+      "q3": 4.1025,
+      "iqr": 1.995,
+      "max": 4.94,
+      "skewness": -0.0496,
+      "kurtosis": -1.2266
+    },
+    "Teacher Rating (n=60)": {
+      "n": 60,
+      "mean": 3.125,
+      "median": 3.275,
+      "mode": [
+        3.11,
+        3.55,
+        4.28
+      ],
+      "std": 0.9498,
+      "variance": 0.9021,
+      "min": 1.05,
+      "q1": 2.4875,
+      "q3": 3.8275,
+      "iqr": 1.34,
+      "max": 4.97,
+      "skewness": -0.4973,
+      "kurtosis": -0.3322
+    },
+    "Enrollment Count per Learner (n=3,000)": {
+      "n": 3000,
+      "mean": 3.3333,
+      "median": 1.0,
+      "mode": [
+        1.0
+      ],
+      "std": 4.3521,
+      "variance": 18.9412,
+      "min": 1.0,
+      "q1": 1.0,
+      "q3": 3.0,
+      "iqr": 2.0,
+      "max": 16.0,
+      "skewness": 1.8809,
+      "kurtosis": 1.8216
+    },
+    "Enrollment Count per Course (n=60)": {
+      "n": 60,
+      "mean": 166.6667,
+      "median": 166.0,
+      "mode": [
+        163.0,
+        166.0
+      ],
+      "std": 12.5234,
+      "variance": 156.8362,
+      "min": 140.0,
+      "q1": 157.5,
+      "q3": 174.75,
+      "iqr": 17.25,
+      "max": 196.0,
+      "skewness": 0.1565,
+      "kurtosis": -0.2103
+    },
+    "Transaction Amount \u2014 All (n=10,000)": {
+      "n": 10000,
+      "mean": 91.1323,
+      "median": 0.0,
+      "mode": [
+        0.0
+      ],
+      "std": 152.0635,
+      "variance": 23123.3152,
+      "min": 0.0,
+      "q1": 0.0,
+      "q3": 119.04,
+      "iqr": 119.04,
+      "max": 490.9,
+      "skewness": 1.4269,
+      "kurtosis": 0.5513
+    },
+    "Transaction Amount \u2014 Paid Only (n=3,597)": {
+      "n": 3597,
+      "mean": 253.3565,
+      "median": 285.05,
+      "mode": [
+        299.57
+      ],
+      "std": 152.2644,
+      "variance": 23184.4593,
+      "min": 0.78,
+      "q1": 117.68,
+      "q3": 346.71,
+      "iqr": 229.03,
+      "max": 490.9,
+      "skewness": -0.0729,
+      "kurtosis": -1.1975
+    }
+  },
+  "chi_square_tests": [
+    {
+      "test_name": "UserGender vs. CourseCategory",
+      "row_variable": "UserGender",
+      "col_variable": "CourseCategory",
+      "research_question": "Is there an association between learner gender and enrolled course category?",
+      "null_hypothesis": "UserGender and CourseCategory are independent (no association in enrollment distribution).",
+      "alternative_hypothesis": "UserGender and CourseCategory are not independent (enrollment distribution differs across groups).",
+      "n": 10000,
+      "table_shape": [
+        2,
+        12
+      ],
+      "chi2_statistic": 8.774,
+      "degrees_of_freedom": 11,
+      "p_value": 0.6427413126240819,
+      "alpha": 0.05,
+      "reject_null_raw": false,
+      "cramers_v": 0.0296,
+      "effect_size_label": "Negligible",
+      "min_expected_cell": 396.71,
+      "pct_expected_cells_below_5": 0.0,
+      "interpretation": "No statistically significant association at alpha=0.05 (p=0.6427); effect size is negligible (Cram\u00e9r's V=0.0296).",
+      "p_value_holm": 1.0,
+      "reject_null_holm": false,
+      "p_value_bonferroni": 1.0,
+      "reject_null_bonferroni": false
+    },
+    {
+      "test_name": "AgeGroup vs. CourseCategory",
+      "row_variable": "AgeGroup",
+      "col_variable": "CourseCategory",
+      "research_question": "Is there an association between learner age group and enrolled course category?",
+      "null_hypothesis": "AgeGroup and CourseCategory are independent (no association in enrollment distribution).",
+      "alternative_hypothesis": "AgeGroup and CourseCategory are not independent (enrollment distribution differs across groups).",
+      "n": 10000,
+      "table_shape": [
+        5,
+        12
+      ],
+      "chi2_statistic": 28.9141,
+      "degrees_of_freedom": 44,
+      "p_value": 0.9614047224629108,
+      "alpha": 0.05,
+      "reject_null_raw": false,
+      "cramers_v": 0.0269,
+      "effect_size_label": "Negligible",
+      "min_expected_cell": 35.38,
+      "pct_expected_cells_below_5": 0.0,
+      "interpretation": "No statistically significant association at alpha=0.05 (p=0.9614); effect size is negligible (Cram\u00e9r's V=0.0269).",
+      "p_value_holm": 1.0,
+      "reject_null_holm": false,
+      "p_value_bonferroni": 1.0,
+      "reject_null_bonferroni": false
+    },
+    {
+      "test_name": "UserGender vs. CourseLevel",
+      "row_variable": "UserGender",
+      "col_variable": "CourseLevel",
+      "research_question": "Is there an association between learner gender and enrolled course level?",
+      "null_hypothesis": "UserGender and CourseLevel are independent (no association in enrollment distribution).",
+      "alternative_hypothesis": "UserGender and CourseLevel are not independent (enrollment distribution differs across groups).",
+      "n": 10000,
+      "table_shape": [
+        2,
+        3
+      ],
+      "chi2_statistic": 0.1978,
+      "degrees_of_freedom": 2,
+      "p_value": 0.9058408855675765,
+      "alpha": 0.05,
+      "reject_null_raw": false,
+      "cramers_v": 0.0044,
+      "effect_size_label": "Negligible",
+      "min_expected_cell": 1452.97,
+      "pct_expected_cells_below_5": 0.0,
+      "interpretation": "No statistically significant association at alpha=0.05 (p=0.9058); effect size is negligible (Cram\u00e9r's V=0.0044).",
+      "p_value_holm": 1.0,
+      "reject_null_holm": false,
+      "p_value_bonferroni": 1.0,
+      "reject_null_bonferroni": false
+    },
+    {
+      "test_name": "AgeGroup vs. CourseLevel",
+      "row_variable": "AgeGroup",
+      "col_variable": "CourseLevel",
+      "research_question": "Is there an association between learner age group and enrolled course level?",
+      "null_hypothesis": "AgeGroup and CourseLevel are independent (no association in enrollment distribution).",
+      "alternative_hypothesis": "AgeGroup and CourseLevel are not independent (enrollment distribution differs across groups).",
+      "n": 10000,
+      "table_shape": [
+        5,
+        3
+      ],
+      "chi2_statistic": 5.1207,
+      "degrees_of_freedom": 8,
+      "p_value": 0.7445997994958466,
+      "alpha": 0.05,
+      "reject_null_raw": false,
+      "cramers_v": 0.016,
+      "effect_size_label": "Negligible",
+      "min_expected_cell": 129.59,
+      "pct_expected_cells_below_5": 0.0,
+      "interpretation": "No statistically significant association at alpha=0.05 (p=0.7446); effect size is negligible (Cram\u00e9r's V=0.0160).",
+      "p_value_holm": 1.0,
+      "reject_null_holm": false,
+      "p_value_bonferroni": 1.0,
+      "reject_null_bonferroni": false
+    }
+  ],
+  "correlations": [
+    {
+      "scope": "Courses (n=60)",
+      "var_x": "CoursePrice",
+      "var_y": "CourseRating",
+      "n": 60,
+      "pearson_r": -0.032,
+      "pearson_p": 0.808383,
+      "spearman_rho": -0.0603,
+      "spearman_p": 0.647083
+    },
+    {
+      "scope": "Courses (n=60)",
+      "var_x": "CoursePrice",
+      "var_y": "TotalEnrollments",
+      "n": 60,
+      "pearson_r": -0.1634,
+      "pearson_p": 0.212349,
+      "spearman_rho": -0.1589,
+      "spearman_p": 0.225148
+    },
+    {
+      "scope": "Courses (n=60)",
+      "var_x": "CoursePrice",
+      "var_y": "CourseDuration",
+      "n": 60,
+      "pearson_r": -0.0961,
+      "pearson_p": 0.465362,
+      "spearman_rho": -0.0029,
+      "spearman_p": 0.982485
+    },
+    {
+      "scope": "Courses (n=60)",
+      "var_x": "CourseDuration",
+      "var_y": "CourseRating",
+      "n": 60,
+      "pearson_r": 0.2094,
+      "pearson_p": 0.108312,
+      "spearman_rho": 0.2038,
+      "spearman_p": 0.118236
+    },
+    {
+      "scope": "Courses (n=60)",
+      "var_x": "CourseDuration",
+      "var_y": "TotalEnrollments",
+      "n": 60,
+      "pearson_r": -0.1034,
+      "pearson_p": 0.431693,
+      "spearman_rho": -0.0735,
+      "spearman_p": 0.576554
+    },
+    {
+      "scope": "Courses (n=60)",
+      "var_x": "CourseRating",
+      "var_y": "TotalEnrollments",
+      "n": 60,
+      "pearson_r": 0.294,
+      "pearson_p": 0.0226,
+      "spearman_rho": 0.2814,
+      "spearman_p": 0.029404
+    },
+    {
+      "scope": "Teachers \u2014 All (n=60)",
+      "var_x": "YearsOfExperience",
+      "var_y": "TeacherRating",
+      "n": 60,
+      "pearson_r": 0.598,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.6705,
+      "spearman_p": 0.0
+    },
+    {
+      "scope": "Teachers \u2014 All (n=60)",
+      "var_x": "YearsOfExperience",
+      "var_y": "TotalTransactions",
+      "n": 60,
+      "pearson_r": 0.6486,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.0901,
+      "spearman_p": 0.493733
+    },
+    {
+      "scope": "Teachers \u2014 All (n=60)",
+      "var_x": "TeacherRating",
+      "var_y": "TotalTransactions",
+      "n": 60,
+      "pearson_r": 0.3183,
+      "pearson_p": 0.013197,
+      "spearman_rho": -0.012,
+      "spearman_p": 0.92736
+    },
+    {
+      "scope": "Teachers \u2014 All (n=60)",
+      "var_x": "Age",
+      "var_y": "YearsOfExperience",
+      "n": 60,
+      "pearson_r": 0.3482,
+      "pearson_p": 0.006401,
+      "spearman_rho": 0.2794,
+      "spearman_p": 0.030607
+    },
+    {
+      "scope": "Teachers \u2014 Excl. Top 2 (n=58)",
+      "var_x": "YearsOfExperience",
+      "var_y": "TeacherRating",
+      "n": 58,
+      "pearson_r": 0.5422,
+      "pearson_p": 1.1e-05,
+      "spearman_rho": 0.6351,
+      "spearman_p": 0.0
+    },
+    {
+      "scope": "Teachers \u2014 Excl. Top 2 (n=58)",
+      "var_x": "YearsOfExperience",
+      "var_y": "TotalTransactions",
+      "n": 58,
+      "pearson_r": 0.1281,
+      "pearson_p": 0.337904,
+      "spearman_rho": -0.0079,
+      "spearman_p": 0.953318
+    },
+    {
+      "scope": "Teachers \u2014 Excl. Top 2 (n=58)",
+      "var_x": "TeacherRating",
+      "var_y": "TotalTransactions",
+      "n": 58,
+      "pearson_r": -0.1067,
+      "pearson_p": 0.425435,
+      "spearman_rho": -0.1204,
+      "spearman_p": 0.367839
+    },
+    {
+      "scope": "Teachers \u2014 Excl. Top 2 (n=58)",
+      "var_x": "Age",
+      "var_y": "YearsOfExperience",
+      "n": 58,
+      "pearson_r": 0.2483,
+      "pearson_p": 0.060199,
+      "spearman_rho": 0.2182,
+      "spearman_p": 0.099939
+    },
+    {
+      "scope": "Learners (n=3,000)",
+      "var_x": "Age",
+      "var_y": "TotalEnrollments",
+      "n": 3000,
+      "pearson_r": -0.0011,
+      "pearson_p": 0.952241,
+      "spearman_rho": -0.0075,
+      "spearman_p": 0.681041
+    },
+    {
+      "scope": "Learners (n=3,000)",
+      "var_x": "Age",
+      "var_y": "TotalSpend",
+      "n": 3000,
+      "pearson_r": -0.0058,
+      "pearson_p": 0.752137,
+      "spearman_rho": -0.0197,
+      "spearman_p": 0.279849
+    },
+    {
+      "scope": "Learners (n=3,000)",
+      "var_x": "TotalEnrollments",
+      "var_y": "TotalSpend",
+      "n": 3000,
+      "pearson_r": 0.8421,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.617,
+      "spearman_p": 0.0
+    }
+  ]
+}
